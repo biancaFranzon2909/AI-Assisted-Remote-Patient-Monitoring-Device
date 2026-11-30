@@ -2,5 +2,10 @@ services:
   ai-service:
     build: .
     ports:
-      - "8000:8000"
+      # Bind the published port to a private interface only (127.0.0.1 = this host; use the
+      # host's LAN address to reach it from the backend on another machine of the internal network).
+      - "${AI_PUBLISH_ADDR:-127.0.0.1}:${AI_PORT:-8000}:8000"
+    environment:
+      ALLOWED_NETWORKS: ${ALLOWED_NETWORKS:-127.0.0.0/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,::1/128,fc00::/7}
+      CORS_ALLOW_ORIGIN_REGEX: ${CORS_ALLOW_ORIGIN_REGEX:-}
     restart: unless-stopped

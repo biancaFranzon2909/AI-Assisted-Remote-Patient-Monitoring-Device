@@ -1,3 +1,4 @@
+import { randomUUID } from "node:crypto";
 import prisma from "@/prisma";
 import { AppError } from "@/lib/errors/AppError";
 import type { IngestReadingDTO, AiPredictionResponse } from "./telemetry.dto";
@@ -17,23 +18,53 @@ const acknowledgeAlert = async (alertId: string) => {
   });
 };
 
-// Monta o recurso HL7 FHIR R4 Observation (para salvar e exibir no dashboard)
+const LOINC = "http://loinc.org";
+const UCUM = "http://unitsofmeasure.org";
+
+const vitalComponent = (code: string, display: string, value: number | null, unit: string) => ({
+  code: { coding: [{ system: LOINC, code, display }] },
+  // Vital-signs profile: a component without a value must say why
+  ...(value !== null
+    ? { valueQuantity: { value, unit, system: UCUM, code: unit } }
+    : {
+        dataAbsentReason: {
+          coding: [{ system: "http://terminology.hl7.org/CodeSystem/data-absent-reason", code: "unknown", display: "Unknown" }],
+          text: "Sensor not reporting",
+        },
+      }),
+});
+
+// HL7 FHIR R4 vital-signs panel (LOINC 85353-1) with one component per wearable vital
 const buildFhirPayload = (patientCode: string, dto: IngestReadingDTO) => ({
   resourceType: "Bundle",
   type: "collection",
   timestamp: dto.simulatedTime,
   entry: [
     {
+      fullUrl: `urn:uuid:${randomUUID()}`,
       resource: {
         resourceType: "Observation",
         status: "final",
+        category: [
+          {
+            coding: [
+              { system: "http://terminology.hl7.org/CodeSystem/observation-category", code: "vital-signs", display: "Vital Signs" },
+            ],
+          },
+        ],
+        code: {
+          coding: [
+            { system: LOINC, code: "85353-1", display: "Vital signs, weight, height, head circumference, oxygen saturation and BMI panel" },
+          ],
+          text: "Wearable vital signs",
+        },
         subject: { reference: `Patient/${patientCode}` },
         effectiveDateTime: dto.simulatedTime,
         component: [
-          { code: { coding: [{ system: "http://loinc.org", code: "8867-4" }] }, valueQuantity: dto.heartRate !== null ? { value: dto.heartRate, unit: "/min" } : undefined },
-          { code: { coding: [{ system: "http://loinc.org", code: "59408-5" }] }, valueQuantity: dto.spo2 !== null ? { value: dto.spo2, unit: "%" } : undefined },
-          { code: { coding: [{ system: "http://loinc.org", code: "9279-1" }] }, valueQuantity: dto.respiratoryRate !== null ? { value: dto.respiratoryRate, unit: "/min" } : undefined },
-          { code: { coding: [{ system: "http://loinc.org", code: "8310-5" }] }, valueQuantity: dto.temperature !== null ? { value: dto.temperature, unit: "Cel" } : undefined },
+          vitalComponent("8867-4", "Heart rate", dto.heartRate, "/min"),
+          vitalComponent("59408-5", "Oxygen saturation in Arterial blood by Pulse oximetry", dto.spo2, "%"),
+          vitalComponent("9279-1", "Respiratory rate", dto.respiratoryRate, "/min"),
+          vitalComponent("8310-5", "Body temperature", dto.temperature, "Cel"),
         ],
       },
     },
@@ -132,7 +163,7 @@ const getDashboardData = async (patientId: string) => {
     where: { id: patientId },
     include: {
       observations: {
-        orderBy: { simulatedTime: "asc" }, // Ordem cronológica para os gráficos
+        orderBy: { simulatedTime: "desc" },
         take: 60,
       },
       alerts: {
@@ -143,7 +174,8 @@ const getDashboardData = async (patientId: string) => {
   });
 
   if (!patient) throw new AppError("Paciente não encontrado.", 404);
-    return patient;
+  // Latest 60 readings, returned in chronological order for the charts.
+  return { ...patient, observations: patient.observations.reverse() };
   };
 
 const resetSimulation = async (patientId: string) => {

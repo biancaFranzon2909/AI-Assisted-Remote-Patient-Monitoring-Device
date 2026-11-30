@@ -46,14 +46,15 @@ export const columns = ()
         const status = row.original.activeAlert
         return (
           <Badge
-            variant={status ? "default" : "destructive"}
             className={
-              status === "baixo"
-                ? "bg-green-600 hover:bg-green-700"
-                : status === "medio" ? "bg-yellow-300 hover:bg-yellow-400" : "bg-red-600 text-white hover:bg-red-700"
+              {
+                low: "bg-green-600 hover:bg-green-700",
+                medium: "bg-yellow-300 text-black hover:bg-yellow-400",
+                high: "bg-red-600 text-white hover:bg-red-700",
+              }[status as string] ?? "bg-slate-500 text-white"
             }
           >
-            {status === "baixo" ? "Low" : status === "medio" ? "Medium" : "High"}
+            {{ low: "Low", medium: "Medium", high: "High" }[status as string] ?? "No signal"}
           </Badge>
         )
       },

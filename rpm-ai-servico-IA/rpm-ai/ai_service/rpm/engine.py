@@ -1,5 +1,10 @@
 """Risk engine: combines the ML model, the partial NEWS2 and the HR trend rule,
-with signal-quality filtering and a 15-minute persistence rule."""
+with signal-quality filtering and a 15-minute persistence rule.
+
+A clinical tier needs at least MIN_VITALS of the 4 vitals at the latest reading (the partial NEWS2
+is only computed with 3 or more); with fewer the answer is "no_signal". A single dropped vital must
+not hide a deteriorating patient, so it is reported in `missing`/`reasons` next to the tier instead.
+"""
 import json
 from pathlib import Path
 
@@ -9,8 +14,9 @@ import pandas as pd
 
 from .pipeline import HR_TREND_BPM, PERSIST, VITALS, feature_frame, news2_band, to_grid
 
-LEVELS = {0: "baixo", 1: "medio", 2: "alto"}
-NAMES_PT = {"hr": "FC", "rr": "FR", "spo2": "SpO2", "temp": "temperatura"}
+LEVELS = {0: "low", 1: "medium", 2: "high"}
+MIN_VITALS = 3
+NAMES = {"hr": "HR", "rr": "RR", "spo2": "SpO2", "temp": "temperature"}
 
 
 class Engine:
@@ -26,17 +32,17 @@ class Engine:
 
     def assess(self, patient_id: str, readings: list[dict]) -> dict:
         if not readings:
-            return self._no_signal(patient_id, list(VITALS), 0, "nenhuma leitura recebida")
+            return self._no_signal(patient_id, list(VITALS), 0, "no readings received")
         grid = to_grid(readings)
         f = feature_frame(grid)
         discarded = int(f.attrs["discarded"].sum())
 
         last_raw = grid.iloc[-1]
         missing = [v for v in VITALS if pd.isna(last_raw[v])]
-        if missing:
-            return self._no_signal(patient_id, missing, discarded, "sensor sem leitura")
+        if len(VITALS) - len(missing) < MIN_VITALS:
+            return self._no_signal(patient_id, missing, discarded, "sensor not reporting")
         if len(grid) < PERSIST:
-            return self._no_signal(patient_id, [], discarded, "aguardando 15 min de dados")
+            return self._no_signal(patient_id, [], discarded, "waiting for 15 min of data")
 
         p = self.booster.predict(f[self.features])
         model_band = self._model_band(p)
@@ -46,17 +52,18 @@ class Engine:
         level = self._hysteresis(combined)
 
         now = f.iloc[-1]
-        drivers = {"modelo": LEVELS[int(model_band[-PERSIST:].min())], "news2": LEVELS[int(nb[-PERSIST:].min())],
-                   "tendencia_fc": bool(trend[-PERSIST:].min())}
+        drivers = {"model": LEVELS[int(model_band[-PERSIST:].min())], "news2": LEVELS[int(nb[-PERSIST:].min())],
+                   "hr_trend": bool(trend[-PERSIST:].min())}
         return {
             "patient_id": patient_id,
             "level": LEVELS[level],
-            "risk": round(float(p[-1]), 3),
+            "risk_score": round(float(p[-1]), 3),
             "news2": None if pd.isna(now["news2"]) else int(now["news2"]),
-            "factors": self._factors(now, drivers, level),
+            "reasons": self._factors(now, drivers, level)
+            + ([f"Not reporting: {', '.join(NAMES[m] for m in missing)}"] if missing else []),
             "drivers": drivers,
             "discarded_readings": discarded,
-            "missing": [],
+            "missing": missing,
         }
 
     @staticmethod
@@ -75,28 +82,28 @@ class Engine:
 
     @staticmethod
     def _no_signal(pid, missing, discarded, reason):
-        return {"patient_id": pid, "level": "sem_sinal", "risk": None, "news2": None,
-                "factors": [reason + (": " + ", ".join(NAMES_PT[m] for m in missing) if missing else "")],
+        return {"patient_id": pid, "level": "no_signal", "risk_score": None, "news2": None,
+                "reasons": [reason + (": " + ", ".join(NAMES[m] for m in missing) if missing else "")],
                 "drivers": None, "discarded_readings": discarded, "missing": missing}
 
     @staticmethod
     def _factors(now, drivers, level) -> list[str]:
         out = []
-        if drivers["tendencia_fc"]:
-            out.append(f"FC subiu {now['hr_delta_2h']:.0f} bpm nas últimas 2 h")
+        if drivers["hr_trend"]:
+            out.append(f"HR up {now['hr_delta_2h']:.0f} bpm in the last 2 h")
         checks = [
-            ("s_rr", "rr", "FR alterada", "/min", 0),
-            ("s_spo2", "spo2", "SpO2 baixa", "%", 0),
-            ("s_hr", "hr", "FC alterada", " bpm", 0),
-            ("s_temp", "temp", "temperatura alterada", " °C", 1),
+            ("s_rr", "rr", "Abnormal RR", "/min", 0),
+            ("s_spo2", "spo2", "Low SpO2", "%", 0),
+            ("s_hr", "hr", "Abnormal HR", " bpm", 0),
+            ("s_temp", "temp", "Abnormal temperature", " °C", 1),
         ]
         for s, v, txt, unit, dec in sorted(checks, key=lambda c: -(now[c[0]] if pd.notna(now[c[0]]) else 0)):
             if pd.notna(now[s]) and now[s] >= 2:
                 out.append(f"{txt} ({now[v + '_last']:.{dec}f}{unit})")
-        for v, thr, word in (("rr", 2, "subindo"), ("spo2", -1, "caindo"), ("hr", 8, "subindo")):
+        for v, thr, word in (("rr", 2, "rising"), ("spo2", -1, "falling"), ("hr", 8, "rising")):
             sl = now.get(f"{v}_slope_1h")
             if pd.notna(sl) and ((thr > 0 and sl >= thr) or (thr < 0 and sl <= thr)):
-                out.append(f"{NAMES_PT[v]} {word} na última hora")
-        if drivers["modelo"] != "baixo" and level > 0 and not out:
-            out.append("padrão de risco identificado pelo modelo nas últimas 2 h")
+                out.append(f"{NAMES[v]} {word} over the last hour")
+        if drivers["model"] != "low" and level > 0 and not out:
+            out.append("Risk pattern detected by the model over the last 2 h")
         return out[:3] if level > 0 else []
