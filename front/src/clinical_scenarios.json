@@ -1,0 +1,466 @@
+{
+  "version": 1,
+  "sample_interval_min": 5,
+  "interpolation": "linear",
+  "vitals": {
+    "heart_rate": {
+      "loinc": "8867-4",
+      "display": "Heart rate",
+      "unit": "/min",
+      "decimals": 0,
+      "noise_sd": 2.4,
+      "min": 20,
+      "max": 250
+    },
+    "spo2": {
+      "loinc": "59408-5",
+      "display": "Oxygen saturation by pulse oximetry",
+      "unit": "%",
+      "decimals": 0,
+      "noise_sd": 0.8,
+      "min": 50,
+      "max": 100
+    },
+    "respiratory_rate": {
+      "loinc": "9279-1",
+      "display": "Respiratory rate",
+      "unit": "/min",
+      "decimals": 0,
+      "noise_sd": 1.8,
+      "min": 3,
+      "max": 70
+    },
+    "temperature": {
+      "loinc": "8310-5",
+      "display": "Body temperature",
+      "unit": "Cel",
+      "decimals": 1,
+      "noise_sd": 0.05,
+      "min": 30,
+      "max": 43
+    }
+  },
+  "scenarios": [
+    {
+      "id": "stable",
+      "name": "Stable patient (control)",
+      "duration_min": 480,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 78,
+          "spo2": 97,
+          "respiratory_rate": 16,
+          "temperature": 36.8
+        },
+        {
+          "t": 480,
+          "heart_rate": 78,
+          "spo2": 97,
+          "respiratory_rate": 16,
+          "temperature": 36.8
+        }
+      ],
+      "expected": "No alert at any point."
+    },
+    {
+      "id": "sepsis",
+      "name": "Progressive sepsis (pulmonary/urinary source)",
+      "duration_min": 480,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 82,
+          "spo2": 97,
+          "respiratory_rate": 17,
+          "temperature": 37.0
+        },
+        {
+          "t": 120,
+          "heart_rate": 92,
+          "spo2": 96,
+          "respiratory_rate": 20,
+          "temperature": 38.0
+        },
+        {
+          "t": 240,
+          "heart_rate": 105,
+          "spo2": 95,
+          "respiratory_rate": 23,
+          "temperature": 38.6
+        },
+        {
+          "t": 360,
+          "heart_rate": 118,
+          "spo2": 93,
+          "respiratory_rate": 26,
+          "temperature": 39.0
+        },
+        {
+          "t": 480,
+          "heart_rate": 128,
+          "spo2": 91,
+          "respiratory_rate": 29,
+          "temperature": 39.3
+        }
+      ],
+      "variants": {
+        "hypothermic": "Same scenario with temperature falling from 36.8 to 35.4 (hypothermic sepsis, common in the elderly and associated with worse prognosis)."
+      },
+      "expected": "Medium risk around t=240, high around t=360."
+    },
+    {
+      "id": "respiratory_failure",
+      "name": "Acute respiratory failure (pneumonia / COPD exacerbation)",
+      "duration_min": 360,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 85,
+          "spo2": 95,
+          "respiratory_rate": 18,
+          "temperature": 37.2
+        },
+        {
+          "t": 120,
+          "heart_rate": 92,
+          "spo2": 93,
+          "respiratory_rate": 22,
+          "temperature": 37.6
+        },
+        {
+          "t": 240,
+          "heart_rate": 102,
+          "spo2": 90,
+          "respiratory_rate": 27,
+          "temperature": 37.9
+        },
+        {
+          "t": 360,
+          "heart_rate": 112,
+          "spo2": 86,
+          "respiratory_rate": 32,
+          "temperature": 38.0
+        }
+      ],
+      "expected": "Medium risk around t=120, high around t=240; SpO2 and RR drive the score."
+    },
+    {
+      "id": "heart_failure",
+      "name": "Acute decompensated heart failure / pulmonary oedema",
+      "duration_min": 180,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 88,
+          "spo2": 95,
+          "respiratory_rate": 18,
+          "temperature": 36.8
+        },
+        {
+          "t": 60,
+          "heart_rate": 100,
+          "spo2": 93,
+          "respiratory_rate": 22,
+          "temperature": 36.8
+        },
+        {
+          "t": 120,
+          "heart_rate": 112,
+          "spo2": 90,
+          "respiratory_rate": 27,
+          "temperature": 36.8
+        },
+        {
+          "t": 180,
+          "heart_rate": 120,
+          "spo2": 87,
+          "respiratory_rate": 30,
+          "temperature": 36.7
+        }
+      ],
+      "expected": "Same pattern as respiratory failure, but afebrile and twice as fast; high risk around t=120."
+    },
+    {
+      "id": "hemorrhage",
+      "name": "Occult haemorrhage / hypovolaemic shock (e.g., GI bleeding)",
+      "duration_min": 240,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 80,
+          "spo2": 98,
+          "respiratory_rate": 16,
+          "temperature": 36.8
+        },
+        {
+          "t": 90,
+          "heart_rate": 95,
+          "spo2": 98,
+          "respiratory_rate": 18,
+          "temperature": 36.7
+        },
+        {
+          "t": 180,
+          "heart_rate": 115,
+          "spo2": 97,
+          "respiratory_rate": 21,
+          "temperature": 36.4
+        },
+        {
+          "t": 240,
+          "heart_rate": 130,
+          "spo2": 96,
+          "respiratory_rate": 24,
+          "temperature": 36.1
+        }
+      ],
+      "expected": "Partial NEWS stays low (max 4) despite shock; only a trend alert (HR +50 bpm in 4 h) catches it."
+    },
+    {
+      "id": "atrial_fibrillation_rvr",
+      "name": "Atrial fibrillation with rapid ventricular response",
+      "duration_min": 120,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 80,
+          "spo2": 96,
+          "respiratory_rate": 17,
+          "temperature": 36.8
+        },
+        {
+          "t": 30,
+          "heart_rate": 80,
+          "spo2": 96,
+          "respiratory_rate": 17,
+          "temperature": 36.8
+        },
+        {
+          "t": 35,
+          "heart_rate": 145,
+          "spo2": 95,
+          "respiratory_rate": 20,
+          "temperature": 36.8
+        },
+        {
+          "t": 120,
+          "heart_rate": 145,
+          "spo2": 95,
+          "respiratory_rate": 20,
+          "temperature": 36.8
+        }
+      ],
+      "noise_override": {
+        "from_t": 35,
+        "heart_rate": 12
+      },
+      "expected": "Abrupt (not gradual) HR jump with high variability (irregular rhythm); medium risk from the red parameter (HR > 130), alert only after HR is sustained for 15 min."
+    },
+    {
+      "id": "opioid_respiratory_depression",
+      "name": "Opioid-induced respiratory depression (post-operative)",
+      "duration_min": 180,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 75,
+          "spo2": 97,
+          "respiratory_rate": 14,
+          "temperature": 36.9
+        },
+        {
+          "t": 60,
+          "heart_rate": 68,
+          "spo2": 95,
+          "respiratory_rate": 11,
+          "temperature": 36.8
+        },
+        {
+          "t": 120,
+          "heart_rate": 60,
+          "spo2": 92,
+          "respiratory_rate": 8,
+          "temperature": 36.7
+        },
+        {
+          "t": 180,
+          "heart_rate": 48,
+          "spo2": 86,
+          "respiratory_rate": 6,
+          "temperature": 36.6
+        }
+      ],
+      "expected": "The only scenario where HR and RR FALL; medium risk around t=120 (RR <= 8), high at the end with hypoxic bradycardia."
+    },
+    {
+      "id": "motion_artifact",
+      "name": "Motion artefact (false alarm)",
+      "duration_min": 120,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 78,
+          "spo2": 97,
+          "respiratory_rate": 16,
+          "temperature": 36.8
+        },
+        {
+          "t": 120,
+          "heart_rate": 78,
+          "spo2": 97,
+          "respiratory_rate": 16,
+          "temperature": 36.8
+        }
+      ],
+      "spikes": [
+        {
+          "t": 20,
+          "heart_rate": 152,
+          "spo2": 74
+        },
+        {
+          "t": 45,
+          "spo2": 79
+        },
+        {
+          "t": 70,
+          "heart_rate": 148,
+          "spo2": 72
+        },
+        {
+          "t": 95,
+          "heart_rate": 160
+        }
+      ],
+      "expected": "No alert: each spike lasts a single sample and must be rejected by the signal-quality / persistence check."
+    },
+    {
+      "id": "transient_fever",
+      "name": "Transient fever (post-op / transfusion reaction)",
+      "duration_min": 240,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 80,
+          "spo2": 97,
+          "respiratory_rate": 16,
+          "temperature": 37.0
+        },
+        {
+          "t": 60,
+          "heart_rate": 92,
+          "spo2": 97,
+          "respiratory_rate": 18,
+          "temperature": 38.4
+        },
+        {
+          "t": 120,
+          "heart_rate": 88,
+          "spo2": 97,
+          "respiratory_rate": 17,
+          "temperature": 38.0
+        },
+        {
+          "t": 180,
+          "heart_rate": 80,
+          "spo2": 97,
+          "respiratory_rate": 16,
+          "temperature": 37.1
+        },
+        {
+          "t": 240,
+          "heart_rate": 80,
+          "spo2": 97,
+          "respiratory_rate": 16,
+          "temperature": 37.0
+        }
+      ],
+      "expected": "Stays low risk throughout (max score 2); must not escalate."
+    },
+    {
+      "id": "sepsis_recovery",
+      "name": "Sepsis responding to treatment",
+      "duration_min": 600,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 82,
+          "spo2": 97,
+          "respiratory_rate": 17,
+          "temperature": 37.0
+        },
+        {
+          "t": 180,
+          "heart_rate": 102,
+          "spo2": 95,
+          "respiratory_rate": 22,
+          "temperature": 38.5
+        },
+        {
+          "t": 300,
+          "heart_rate": 118,
+          "spo2": 93,
+          "respiratory_rate": 26,
+          "temperature": 39.0
+        },
+        {
+          "t": 420,
+          "heart_rate": 104,
+          "spo2": 95,
+          "respiratory_rate": 22,
+          "temperature": 38.2
+        },
+        {
+          "t": 600,
+          "heart_rate": 86,
+          "spo2": 97,
+          "respiratory_rate": 18,
+          "temperature": 37.2
+        }
+      ],
+      "expected": "Rises to high risk around t=300 and the alert must de-escalate on its own as vitals normalise."
+    },
+    {
+      "id": "signal_loss",
+      "name": "Signal loss (loose sensor / battery)",
+      "duration_min": 120,
+      "keyframes": [
+        {
+          "t": 0,
+          "heart_rate": 78,
+          "spo2": 97,
+          "respiratory_rate": 16,
+          "temperature": 36.8
+        },
+        {
+          "t": 120,
+          "heart_rate": 78,
+          "spo2": 97,
+          "respiratory_rate": 16,
+          "temperature": 36.8
+        }
+      ],
+      "gaps": [
+        {
+          "from_t": 30,
+          "to_t": 60,
+          "vitals": [
+            "spo2"
+          ]
+        },
+        {
+          "from_t": 80,
+          "to_t": 100,
+          "vitals": [
+            "heart_rate",
+            "spo2",
+            "respiratory_rate",
+            "temperature"
+          ]
+        }
+      ],
+      "expected": "Dashboard shows 'no signal' (not a clinical alert); missing values must never become zero."
+    }
+  ]
+}

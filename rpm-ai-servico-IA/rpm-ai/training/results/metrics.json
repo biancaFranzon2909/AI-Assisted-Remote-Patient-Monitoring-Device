@@ -1,0 +1,100 @@
+{
+  "dataset": {
+    "prediction_points": 129498,
+    "stays": 2288,
+    "positive_rate": 0.01985358847240884,
+    "train_stays": 1601,
+    "test_stays": 687,
+    "test_points": 40168,
+    "test_positives": 723
+  },
+  "auroc": {
+    "model": 0.8595269390455083,
+    "news2": 0.8075172689111212,
+    "model_ci95": [
+      0.8370577935625144,
+      0.8830580419237272
+    ],
+    "news2_ci95": [
+      0.7814630600266992,
+      0.8381391488179005
+    ]
+  },
+  "auprc": {
+    "model": 0.1537459365647618,
+    "news2": 0.10271349926162901,
+    "model_ci95": [
+      0.12102534776888992,
+      0.19499016693754193
+    ],
+    "news2_ci95": [
+      0.07773363438718187,
+      0.12988093427333944
+    ]
+  },
+  "operating_point": {
+    "description": "NEWS2 partial >= 5 or any red parameter (clinical 'urgent review' trigger) vs model threshold set on validation to match NEWS2 sensitivity",
+    "news2": {
+      "sensitivity": 0.6099585062240664,
+      "ppv": 0.05468071915685059,
+      "false_alerts_per_patient_day": 4.555267874925313,
+      "alerts_per_patient_day": 4.81876120294762,
+      "mean_lead_time_hours": 2.3013117283950617,
+      "events_caught_fraction": 0.8275862068965517
+    },
+    "model": {
+      "sensitivity": 0.6804979253112033,
+      "ppv": 0.0798442064264849,
+      "false_alerts_per_patient_day": 3.3877713602867954,
+      "alerts_per_patient_day": 3.681736705835491,
+      "mean_lead_time_hours": 2.2772925764192142,
+      "events_caught_fraction": 0.8773946360153256
+    }
+  },
+  "thresholds": {
+    "medium": 0.49937453206951243,
+    "high": 0.9012681819852377
+  },
+  "top_features": [
+    [
+      "news2",
+      0.3259
+    ],
+    [
+      "rr_max_2h",
+      0.057
+    ],
+    [
+      "spo2_mean_2h",
+      0.0552
+    ],
+    [
+      "rr_mean_2h",
+      0.0282
+    ],
+    [
+      "spo2_std_2h",
+      0.0282
+    ],
+    [
+      "hr_max_2h",
+      0.0241
+    ],
+    [
+      "hr_min_1h",
+      0.0213
+    ],
+    [
+      "rr_std_2h",
+      0.0202
+    ],
+    [
+      "hr_mean_1h",
+      0.0198
+    ],
+    [
+      "spo2_min_2h",
+      0.0191
+    ]
+  ]
+}

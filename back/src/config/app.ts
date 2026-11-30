@@ -1,19 +1,10 @@
 import express, { Request } from "express";
 import router from "@/router";
-import authMiddleware from "@/middlewares/auth";
-import verifyRole from "@/middlewares/verifyRole";
 import cors, { CorsOptions, CorsOptionsDelegate, CorsRequest } from "cors";
 import cookieParser from "cookie-parser";
 import helmet from "helmet";
 import requestIdMiddleware from "@/middlewares/requestId";
 import errorMiddleware, { notFoundMiddleware } from "@/middlewares/errorMiddleware";
-import {
-  loginLimiter,
-  passwordResetLimiter,
-  passwordResetVerifyLimiter,
-  refreshTokenLimiter,
-  registerLimiter,
-} from "@/middlewares/rateLimit";
 
 //types global
 import "@/types";
@@ -59,20 +50,8 @@ app.use("/api", (req, _res, next) => {
   next();
 });
 
-// Limite de requisições nas rotas sensíveis sem login (antes de ler o corpo).
-// `/convite/create` é limitado por usuário na própria rota (src/router/index.ts), depois do authMiddleware.
-app.post("/auth/login", loginLimiter);
-app.post("/auth/register", registerLimiter);
-app.post("/auth/password-reset", passwordResetLimiter);
-app.post("/auth/password-reset-verify", passwordResetVerifyLimiter);
-app.post("/auth/refresh-token", refreshTokenLimiter);
-
 //3. config do express se precisar
 app.use(express.json({ limit: "1mb" }));
-
-//4. middlewares de autenticacao e etc...
-app.use(authMiddleware); // Middleware de autenticação
-// app.use(verifyRole); //Controla o acesso dos Cargos (RBAC)
 
 //5. Assinaturas de rotas
 app.use(router);

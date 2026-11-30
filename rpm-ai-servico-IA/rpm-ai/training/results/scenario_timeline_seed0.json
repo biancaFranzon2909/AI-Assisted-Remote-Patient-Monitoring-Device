@@ -1,0 +1,6232 @@
+{
+ "stable": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.058,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.099,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.083,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.073,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.043,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.014,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.014,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.018,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.02,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.023,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.018,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 85,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 90,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 95,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 110,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 115,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 120,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 125,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 130,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 135,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 140,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.016,
+   "factors": []
+  },
+  {
+   "t": 145,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.023,
+   "factors": []
+  },
+  {
+   "t": 150,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.025,
+   "factors": []
+  },
+  {
+   "t": 155,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.026,
+   "factors": []
+  },
+  {
+   "t": 160,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.02,
+   "factors": []
+  },
+  {
+   "t": 165,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.022,
+   "factors": []
+  },
+  {
+   "t": 170,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.019,
+   "factors": []
+  },
+  {
+   "t": 175,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.019,
+   "factors": []
+  },
+  {
+   "t": 180,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 185,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.007,
+   "factors": []
+  },
+  {
+   "t": 190,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.006,
+   "factors": []
+  },
+  {
+   "t": 195,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.007,
+   "factors": []
+  },
+  {
+   "t": 200,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.008,
+   "factors": []
+  },
+  {
+   "t": 205,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  },
+  {
+   "t": 210,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.008,
+   "factors": []
+  },
+  {
+   "t": 215,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.008,
+   "factors": []
+  },
+  {
+   "t": 220,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.007,
+   "factors": []
+  },
+  {
+   "t": 225,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.005,
+   "factors": []
+  },
+  {
+   "t": 230,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.006,
+   "factors": []
+  },
+  {
+   "t": 235,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.006,
+   "factors": []
+  },
+  {
+   "t": 240,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.025,
+   "factors": []
+  },
+  {
+   "t": 245,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 250,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.016,
+   "factors": []
+  },
+  {
+   "t": 255,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 260,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 265,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 270,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.014,
+   "factors": []
+  },
+  {
+   "t": 275,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 280,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 285,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 290,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.014,
+   "factors": []
+  },
+  {
+   "t": 295,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.014,
+   "factors": []
+  },
+  {
+   "t": 300,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.014,
+   "factors": []
+  },
+  {
+   "t": 305,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 310,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 315,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.019,
+   "factors": []
+  },
+  {
+   "t": 320,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.019,
+   "factors": []
+  },
+  {
+   "t": 325,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.017,
+   "factors": []
+  },
+  {
+   "t": 330,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 335,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 340,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 345,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 350,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  },
+  {
+   "t": 355,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 360,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 365,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 370,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 375,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.007,
+   "factors": []
+  },
+  {
+   "t": 380,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 385,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  },
+  {
+   "t": 390,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.005,
+   "factors": []
+  },
+  {
+   "t": 395,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  },
+  {
+   "t": 400,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.007,
+   "factors": []
+  },
+  {
+   "t": 405,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 410,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 415,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 420,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.006,
+   "factors": []
+  },
+  {
+   "t": 425,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 430,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  },
+  {
+   "t": 435,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.005,
+   "factors": []
+  },
+  {
+   "t": 440,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.006,
+   "factors": []
+  },
+  {
+   "t": 445,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.006,
+   "factors": []
+  },
+  {
+   "t": 450,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  },
+  {
+   "t": 455,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 460,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 465,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 470,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 475,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.018,
+   "factors": []
+  },
+  {
+   "t": 480,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.014,
+   "factors": []
+  }
+ ],
+ "sepsis": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.051,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.05,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.031,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.039,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.038,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.045,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.045,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.047,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.051,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.06,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.067,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.064,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.075,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.074,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.08,
+   "factors": []
+  },
+  {
+   "t": 85,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.126,
+   "factors": []
+  },
+  {
+   "t": 90,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.08,
+   "factors": []
+  },
+  {
+   "t": 95,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.057,
+   "factors": []
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.04,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.055,
+   "factors": []
+  },
+  {
+   "t": 110,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.033,
+   "factors": []
+  },
+  {
+   "t": 115,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.044,
+   "factors": []
+  },
+  {
+   "t": 120,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.075,
+   "factors": []
+  },
+  {
+   "t": 125,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.093,
+   "factors": []
+  },
+  {
+   "t": 130,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.095,
+   "factors": []
+  },
+  {
+   "t": 135,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.097,
+   "factors": []
+  },
+  {
+   "t": 140,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.125,
+   "factors": []
+  },
+  {
+   "t": 145,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.215,
+   "factors": []
+  },
+  {
+   "t": 150,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.253,
+   "factors": []
+  },
+  {
+   "t": 155,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.646,
+   "factors": []
+  },
+  {
+   "t": 160,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.588,
+   "factors": []
+  },
+  {
+   "t": 165,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.579,
+   "factors": [
+    "FR alterada (23/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 170,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.635,
+   "factors": [
+    "FR alterada (21/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 175,
+   "level": "medio",
+   "news2": 2,
+   "risk": 0.288,
+   "factors": [
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 180,
+   "level": "medio",
+   "news2": 2,
+   "risk": 0.297,
+   "factors": [
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 185,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.292,
+   "factors": []
+  },
+  {
+   "t": 190,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.283,
+   "factors": []
+  },
+  {
+   "t": 195,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.418,
+   "factors": []
+  },
+  {
+   "t": 200,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.484,
+   "factors": []
+  },
+  {
+   "t": 205,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.425,
+   "factors": []
+  },
+  {
+   "t": 210,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.465,
+   "factors": []
+  },
+  {
+   "t": 215,
+   "level": "medio",
+   "news2": 3,
+   "risk": 0.467,
+   "factors": [
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 220,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.417,
+   "factors": []
+  },
+  {
+   "t": 225,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.693,
+   "factors": []
+  },
+  {
+   "t": 230,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.708,
+   "factors": []
+  },
+  {
+   "t": 235,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.717,
+   "factors": [
+    "FR alterada (22/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 240,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.825,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 245,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.732,
+   "factors": [
+    "FR alterada (22/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 250,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.778,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 255,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.821,
+   "factors": [
+    "FR alterada (24/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 260,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.821,
+   "factors": [
+    "FR alterada (24/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 265,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.861,
+   "factors": [
+    "FR alterada (24/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 270,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.863,
+   "factors": [
+    "FR alterada (23/min)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 275,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.881,
+   "factors": [
+    "FR alterada (23/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 280,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.878,
+   "factors": [
+    "FR alterada (23/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 285,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.884,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 290,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.878,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 295,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.896,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 300,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.9,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 305,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.892,
+   "factors": [
+    "FR alterada (26/min)"
+   ]
+  },
+  {
+   "t": 310,
+   "level": "medio",
+   "news2": 7,
+   "risk": 0.903,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (93%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 315,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.903,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (112 bpm)"
+   ]
+  },
+  {
+   "t": 320,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.921,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (114 bpm)"
+   ]
+  },
+  {
+   "t": 325,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.915,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (114 bpm)"
+   ]
+  },
+  {
+   "t": 330,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.92,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (114 bpm)"
+   ]
+  },
+  {
+   "t": 335,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.885,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (118 bpm)"
+   ]
+  },
+  {
+   "t": 340,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.925,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (118 bpm)"
+   ]
+  },
+  {
+   "t": 345,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.92,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 350,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.919,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 355,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.919,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 360,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.911,
+   "factors": [
+    "FR alterada (26/min)",
+    "FC alterada (119 bpm)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 365,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.902,
+   "factors": [
+    "FR alterada (26/min)",
+    "FC alterada (119 bpm)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 370,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.905,
+   "factors": [
+    "FR alterada (25/min)",
+    "FC alterada (120 bpm)"
+   ]
+  },
+  {
+   "t": 375,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.922,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 380,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.918,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (118 bpm)"
+   ]
+  },
+  {
+   "t": 385,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.923,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (118 bpm)"
+   ]
+  },
+  {
+   "t": 390,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.931,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (121 bpm)"
+   ]
+  },
+  {
+   "t": 395,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.933,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (122 bpm)"
+   ]
+  },
+  {
+   "t": 400,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.93,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (122 bpm)"
+   ]
+  },
+  {
+   "t": 405,
+   "level": "alto",
+   "news2": 10,
+   "risk": 0.917,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (91%)",
+    "FC alterada (122 bpm)"
+   ]
+  },
+  {
+   "t": 410,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.927,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (121 bpm)"
+   ]
+  },
+  {
+   "t": 415,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.923,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (120 bpm)"
+   ]
+  },
+  {
+   "t": 420,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.936,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (120 bpm)"
+   ]
+  },
+  {
+   "t": 425,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.942,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (120 bpm)"
+   ]
+  },
+  {
+   "t": 430,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.954,
+   "factors": [
+    "FR alterada (29/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 435,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.955,
+   "factors": [
+    "FR alterada (29/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 440,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.943,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 445,
+   "level": "alto",
+   "news2": 10,
+   "risk": 0.947,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (91%)",
+    "FC alterada (127 bpm)"
+   ]
+  },
+  {
+   "t": 450,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.954,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 455,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.946,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (129 bpm)"
+   ]
+  },
+  {
+   "t": 460,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.94,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 465,
+   "level": "alto",
+   "news2": 10,
+   "risk": 0.931,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (91%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 470,
+   "level": "alto",
+   "news2": 10,
+   "risk": 0.936,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 475,
+   "level": "alto",
+   "news2": 10,
+   "risk": 0.937,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (128 bpm)"
+   ]
+  },
+  {
+   "t": 480,
+   "level": "alto",
+   "news2": 10,
+   "risk": 0.94,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (91%)",
+    "FC alterada (128 bpm)"
+   ]
+  }
+ ],
+ "sepsis_hypothermic": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.056,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.043,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.031,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.03,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.029,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.035,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.034,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.037,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.033,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.038,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.048,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.042,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.05,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.057,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.067,
+   "factors": []
+  },
+  {
+   "t": 85,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.104,
+   "factors": []
+  },
+  {
+   "t": 90,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.079,
+   "factors": []
+  },
+  {
+   "t": 95,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.06,
+   "factors": []
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.038,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.062,
+   "factors": []
+  },
+  {
+   "t": 110,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.032,
+   "factors": []
+  },
+  {
+   "t": 115,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.042,
+   "factors": []
+  },
+  {
+   "t": 120,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.049,
+   "factors": []
+  },
+  {
+   "t": 125,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.069,
+   "factors": []
+  },
+  {
+   "t": 130,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.07,
+   "factors": []
+  },
+  {
+   "t": 135,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.065,
+   "factors": []
+  },
+  {
+   "t": 140,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.096,
+   "factors": []
+  },
+  {
+   "t": 145,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.155,
+   "factors": []
+  },
+  {
+   "t": 150,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.176,
+   "factors": []
+  },
+  {
+   "t": 155,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.473,
+   "factors": []
+  },
+  {
+   "t": 160,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.424,
+   "factors": []
+  },
+  {
+   "t": 165,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.424,
+   "factors": []
+  },
+  {
+   "t": 170,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.416,
+   "factors": []
+  },
+  {
+   "t": 175,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.218,
+   "factors": []
+  },
+  {
+   "t": 180,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.147,
+   "factors": []
+  },
+  {
+   "t": 185,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.196,
+   "factors": []
+  },
+  {
+   "t": 190,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.223,
+   "factors": []
+  },
+  {
+   "t": 195,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.254,
+   "factors": []
+  },
+  {
+   "t": 200,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.289,
+   "factors": []
+  },
+  {
+   "t": 205,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.326,
+   "factors": []
+  },
+  {
+   "t": 210,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.407,
+   "factors": []
+  },
+  {
+   "t": 215,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.36,
+   "factors": []
+  },
+  {
+   "t": 220,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.4,
+   "factors": []
+  },
+  {
+   "t": 225,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.526,
+   "factors": []
+  },
+  {
+   "t": 230,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.573,
+   "factors": []
+  },
+  {
+   "t": 235,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.599,
+   "factors": [
+    "FR alterada (22/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 240,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.731,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 245,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.722,
+   "factors": [
+    "FR alterada (22/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 250,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.734,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 255,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.669,
+   "factors": [
+    "FR alterada (24/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 260,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.645,
+   "factors": [
+    "FR alterada (24/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 265,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.742,
+   "factors": [
+    "FR alterada (24/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 270,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.818,
+   "factors": [
+    "FR alterada (23/min)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 275,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.824,
+   "factors": [
+    "FR alterada (23/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 280,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.829,
+   "factors": [
+    "FR alterada (23/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 285,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.848,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 290,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.859,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 295,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.888,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 300,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.88,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 305,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.874,
+   "factors": [
+    "FR alterada (26/min)"
+   ]
+  },
+  {
+   "t": 310,
+   "level": "medio",
+   "news2": 7,
+   "risk": 0.869,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (93%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 315,
+   "level": "medio",
+   "news2": 8,
+   "risk": 0.878,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (112 bpm)"
+   ]
+  },
+  {
+   "t": 320,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.88,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (114 bpm)"
+   ]
+  },
+  {
+   "t": 325,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.87,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (114 bpm)"
+   ]
+  },
+  {
+   "t": 330,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.886,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (114 bpm)"
+   ]
+  },
+  {
+   "t": 335,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.851,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (118 bpm)"
+   ]
+  },
+  {
+   "t": 340,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.909,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (118 bpm)"
+   ]
+  },
+  {
+   "t": 345,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.907,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 350,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.907,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 355,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.92,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 360,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.921,
+   "factors": [
+    "FR alterada (26/min)",
+    "FC alterada (119 bpm)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 365,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.917,
+   "factors": [
+    "FR alterada (26/min)",
+    "FC alterada (119 bpm)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 370,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.917,
+   "factors": [
+    "FR alterada (25/min)",
+    "FC alterada (120 bpm)"
+   ]
+  },
+  {
+   "t": 375,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.915,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 380,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.911,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (118 bpm)"
+   ]
+  },
+  {
+   "t": 385,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.9,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (118 bpm)"
+   ]
+  },
+  {
+   "t": 390,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.901,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (121 bpm)"
+   ]
+  },
+  {
+   "t": 395,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.925,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (122 bpm)"
+   ]
+  },
+  {
+   "t": 400,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.922,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (122 bpm)"
+   ]
+  },
+  {
+   "t": 405,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.911,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (91%)",
+    "FC alterada (122 bpm)"
+   ]
+  },
+  {
+   "t": 410,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.924,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (121 bpm)"
+   ]
+  },
+  {
+   "t": 415,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.92,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (120 bpm)"
+   ]
+  },
+  {
+   "t": 420,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.945,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (120 bpm)"
+   ]
+  },
+  {
+   "t": 425,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.945,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (120 bpm)"
+   ]
+  },
+  {
+   "t": 430,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.953,
+   "factors": [
+    "FR alterada (29/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 435,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.949,
+   "factors": [
+    "FR alterada (29/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 440,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.945,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 445,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.931,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (91%)",
+    "FC alterada (127 bpm)"
+   ]
+  },
+  {
+   "t": 450,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.944,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 455,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.915,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (129 bpm)"
+   ]
+  },
+  {
+   "t": 460,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.927,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 465,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.932,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (91%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 470,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.943,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (125 bpm)"
+   ]
+  },
+  {
+   "t": 475,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.94,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (128 bpm)"
+   ]
+  },
+  {
+   "t": 480,
+   "level": "alto",
+   "news2": 9,
+   "risk": 0.939,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (91%)",
+    "FC alterada (128 bpm)"
+   ]
+  }
+ ],
+ "respiratory_failure": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.053,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.05,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.053,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.052,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.058,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.112,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.121,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.117,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.125,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.193,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.212,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.249,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.193,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.225,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.164,
+   "factors": []
+  },
+  {
+   "t": 85,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.214,
+   "factors": []
+  },
+  {
+   "t": 90,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.173,
+   "factors": []
+  },
+  {
+   "t": 95,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.703,
+   "factors": []
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.651,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.648,
+   "factors": [
+    "FR alterada (21/min)",
+    "SpO2 baixa (93%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 110,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.621,
+   "factors": [
+    "FR alterada (21/min)",
+    "SpO2 baixa (93%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 115,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.616,
+   "factors": [
+    "FR alterada (23/min)",
+    "SpO2 baixa (93%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 120,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.633,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 125,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.605,
+   "factors": [
+    "FR alterada (23/min)",
+    "SpO2 baixa (93%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 130,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.621,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 135,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.672,
+   "factors": [
+    "FR alterada (23/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 140,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.715,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 145,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.734,
+   "factors": [
+    "FR alterada (23/min)",
+    "SpO2 baixa (93%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 150,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.766,
+   "factors": [
+    "FR alterada (23/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 155,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.788,
+   "factors": [
+    "FR alterada (23/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 160,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.806,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (21/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 165,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.852,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (23/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 170,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.864,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (23/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 175,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.837,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (23/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 180,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.839,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (92%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 185,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.875,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 190,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.877,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 195,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.89,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 200,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.849,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (24/min)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 205,
+   "level": "medio",
+   "news2": 7,
+   "risk": 0.871,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (91%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 210,
+   "level": "medio",
+   "news2": 7,
+   "risk": 0.894,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (91%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 215,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.9,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (91%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 220,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.868,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (91%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 225,
+   "level": "alto",
+   "news2": 6,
+   "risk": 0.851,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (24/min)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 230,
+   "level": "alto",
+   "news2": 6,
+   "risk": 0.861,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "FR alterada (24/min)"
+   ]
+  },
+  {
+   "t": 235,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.885,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (91%)"
+   ]
+  },
+  {
+   "t": 240,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.896,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (91%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 245,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.885,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (91%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 250,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.893,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (90%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 255,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.905,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (89%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 260,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.907,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (89%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 265,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.907,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (89%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 270,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.906,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (89%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 275,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.914,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (88%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 280,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.922,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (88%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 285,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.936,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (88%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 290,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.945,
+   "factors": [
+    "FR alterada (30/min)",
+    "SpO2 baixa (88%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 295,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.952,
+   "factors": [
+    "FR alterada (30/min)",
+    "SpO2 baixa (88%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 300,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.949,
+   "factors": [
+    "FR alterada (30/min)",
+    "SpO2 baixa (89%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 305,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.941,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (88%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 310,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.948,
+   "factors": [
+    "FR alterada (29/min)",
+    "SpO2 baixa (89%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 315,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.948,
+   "factors": [
+    "FR alterada (29/min)",
+    "SpO2 baixa (89%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 320,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.953,
+   "factors": [
+    "FR alterada (31/min)",
+    "SpO2 baixa (89%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 325,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.956,
+   "factors": [
+    "FR alterada (33/min)",
+    "SpO2 baixa (88%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 330,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.956,
+   "factors": [
+    "FR alterada (31/min)",
+    "SpO2 baixa (88%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 335,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.956,
+   "factors": [
+    "FR alterada (32/min)",
+    "SpO2 baixa (87%)",
+    "FC alterada (113 bpm)"
+   ]
+  },
+  {
+   "t": 340,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.954,
+   "factors": [
+    "FR alterada (31/min)",
+    "SpO2 baixa (87%)",
+    "FC alterada (113 bpm)"
+   ]
+  },
+  {
+   "t": 345,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.955,
+   "factors": [
+    "FR alterada (32/min)",
+    "SpO2 baixa (87%)",
+    "FC alterada (112 bpm)"
+   ]
+  },
+  {
+   "t": 350,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.956,
+   "factors": [
+    "FR alterada (32/min)",
+    "SpO2 baixa (87%)",
+    "FC alterada (111 bpm)"
+   ]
+  },
+  {
+   "t": 355,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.955,
+   "factors": [
+    "FR alterada (32/min)",
+    "SpO2 baixa (87%)",
+    "FC alterada (111 bpm)"
+   ]
+  },
+  {
+   "t": 360,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.944,
+   "factors": [
+    "FR alterada (31/min)",
+    "SpO2 baixa (86%)",
+    "FC alterada (113 bpm)"
+   ]
+  }
+ ],
+ "heart_failure": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.059,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.077,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.025,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.23,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.064,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.057,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.091,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.095,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.072,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.096,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.374,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.406,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.603,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 6,
+   "risk": 0.722,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.687,
+   "factors": [
+    "FR alterada (23/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 85,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.805,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 90,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.834,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 95,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.874,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 100,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.892,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 105,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.917,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (92%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 110,
+   "level": "medio",
+   "news2": 7,
+   "risk": 0.873,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (90%)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 115,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.865,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (112 bpm)"
+   ]
+  },
+  {
+   "t": 120,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.862,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (112 bpm)"
+   ]
+  },
+  {
+   "t": 125,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.866,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (113 bpm)"
+   ]
+  },
+  {
+   "t": 130,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.903,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (89%)",
+    "FC alterada (113 bpm)"
+   ]
+  },
+  {
+   "t": 135,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.904,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (112 bpm)"
+   ]
+  },
+  {
+   "t": 140,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.904,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (89%)",
+    "FC alterada (112 bpm)"
+   ]
+  },
+  {
+   "t": 145,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.904,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (114 bpm)"
+   ]
+  },
+  {
+   "t": 150,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.906,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (114 bpm)"
+   ]
+  },
+  {
+   "t": 155,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.895,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (90%)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 160,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.893,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (89%)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 165,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.896,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (88%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 170,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.899,
+   "factors": [
+    "FR alterada (28/min)",
+    "SpO2 baixa (88%)",
+    "FC alterada (119 bpm)"
+   ]
+  },
+  {
+   "t": 175,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.921,
+   "factors": [
+    "FR alterada (30/min)",
+    "SpO2 baixa (88%)",
+    "FC alterada (119 bpm)"
+   ]
+  },
+  {
+   "t": 180,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.921,
+   "factors": [
+    "FR alterada (29/min)",
+    "SpO2 baixa (88%)",
+    "FC alterada (119 bpm)"
+   ]
+  }
+ ],
+ "hemorrhage": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.06,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.008,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.017,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.021,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.02,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.018,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.024,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.016,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.019,
+   "factors": []
+  },
+  {
+   "t": 85,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.018,
+   "factors": []
+  },
+  {
+   "t": 90,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 95,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.016,
+   "factors": []
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 110,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 115,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 120,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 125,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.023,
+   "factors": []
+  },
+  {
+   "t": 130,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.033,
+   "factors": []
+  },
+  {
+   "t": 135,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.04,
+   "factors": []
+  },
+  {
+   "t": 140,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.06,
+   "factors": []
+  },
+  {
+   "t": 145,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.06,
+   "factors": []
+  },
+  {
+   "t": 150,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.044,
+   "factors": []
+  },
+  {
+   "t": 155,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.078,
+   "factors": []
+  },
+  {
+   "t": 160,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.072,
+   "factors": []
+  },
+  {
+   "t": 165,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.085,
+   "factors": []
+  },
+  {
+   "t": 170,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.224,
+   "factors": []
+  },
+  {
+   "t": 175,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.217,
+   "factors": []
+  },
+  {
+   "t": 180,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.225,
+   "factors": []
+  },
+  {
+   "t": 185,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.282,
+   "factors": []
+  },
+  {
+   "t": 190,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.261,
+   "factors": []
+  },
+  {
+   "t": 195,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.331,
+   "factors": []
+  },
+  {
+   "t": 200,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.345,
+   "factors": []
+  },
+  {
+   "t": 205,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.409,
+   "factors": []
+  },
+  {
+   "t": 210,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.335,
+   "factors": []
+  },
+  {
+   "t": 215,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.453,
+   "factors": [
+    "FR alterada (24/min)",
+    "FC alterada (126 bpm)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 220,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.56,
+   "factors": []
+  },
+  {
+   "t": 225,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.583,
+   "factors": [
+    "FR alterada (24/min)",
+    "FC alterada (126 bpm)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 230,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.606,
+   "factors": [
+    "FR alterada (24/min)",
+    "FC alterada (126 bpm)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 235,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.707,
+   "factors": [
+    "FC alterada (131 bpm)",
+    "FR alterada (24/min)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 240,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.712,
+   "factors": [
+    "FC alterada (133 bpm)",
+    "FR alterada (23/min)",
+    "SpO2 caindo na última hora"
+   ]
+  }
+ ],
+ "atrial_fibrillation_rvr": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.064,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.117,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.088,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.081,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.052,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.048,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.351,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 4,
+   "risk": 0.324,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.379,
+   "factors": [
+    "FC alterada (137 bpm)",
+    "FR subindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 55,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.414,
+   "factors": [
+    "FC alterada (138 bpm)",
+    "FR subindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 60,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.399,
+   "factors": [
+    "FC alterada (138 bpm)",
+    "FR subindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 65,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.49,
+   "factors": [
+    "FC alterada (142 bpm)",
+    "FR subindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 70,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.373,
+   "factors": [
+    "FR alterada (21/min)",
+    "FC alterada (130 bpm)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 75,
+   "level": "medio",
+   "news2": 3,
+   "risk": 0.181,
+   "factors": [
+    "FC alterada (136 bpm)",
+    "FR subindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 80,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.538,
+   "factors": [
+    "FC alterada (136 bpm)",
+    "FR alterada (21/min)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 85,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.533,
+   "factors": [
+    "FC alterada (138 bpm)",
+    "FR alterada (22/min)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 90,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.522,
+   "factors": [
+    "FC alterada (141 bpm)",
+    "FR alterada (22/min)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 95,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.755,
+   "factors": [
+    "FC alterada (150 bpm)",
+    "FR alterada (21/min)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 100,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.59,
+   "factors": [
+    "FC alterada (150 bpm)",
+    "FR subindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 105,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.58,
+   "factors": [
+    "FC alterada (158 bpm)",
+    "FR subindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 110,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.529,
+   "factors": [
+    "FC alterada (143 bpm)",
+    "FR alterada (21/min)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 115,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.66,
+   "factors": [
+    "FC alterada (149 bpm)",
+    "FR alterada (21/min)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 120,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.654,
+   "factors": [
+    "FC alterada (149 bpm)",
+    "FR alterada (22/min)",
+    "FC subindo na última hora"
+   ]
+  }
+ ],
+ "opioid_respiratory_depression": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.056,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.033,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.032,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.028,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.026,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.022,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.016,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.014,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.005,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.004,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.023,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.025,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.026,
+   "factors": []
+  },
+  {
+   "t": 85,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.021,
+   "factors": []
+  },
+  {
+   "t": 90,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.039,
+   "factors": []
+  },
+  {
+   "t": 95,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.035,
+   "factors": []
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.046,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.05,
+   "factors": []
+  },
+  {
+   "t": 110,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.065,
+   "factors": []
+  },
+  {
+   "t": 115,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.078,
+   "factors": []
+  },
+  {
+   "t": 120,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.366,
+   "factors": []
+  },
+  {
+   "t": 125,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.394,
+   "factors": []
+  },
+  {
+   "t": 130,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.428,
+   "factors": [
+    "FR alterada (6/min)",
+    "SpO2 baixa (91%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 135,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.138,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 140,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.156,
+   "factors": [
+    "SpO2 baixa (91%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 145,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.438,
+   "factors": [
+    "FR alterada (7/min)",
+    "SpO2 baixa (91%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 150,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.454,
+   "factors": [
+    "FR alterada (7/min)",
+    "SpO2 baixa (90%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 155,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.285,
+   "factors": [
+    "FR alterada (5/min)",
+    "SpO2 baixa (90%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 160,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.256,
+   "factors": [
+    "FR alterada (5/min)",
+    "SpO2 baixa (89%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 165,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.293,
+   "factors": [
+    "FR alterada (5/min)",
+    "SpO2 baixa (88%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 170,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.274,
+   "factors": [
+    "FR alterada (5/min)",
+    "SpO2 baixa (88%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 175,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.234,
+   "factors": [
+    "FR alterada (7/min)",
+    "SpO2 baixa (88%)",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 180,
+   "level": "medio",
+   "news2": 7,
+   "risk": 0.243,
+   "factors": [
+    "FR alterada (5/min)",
+    "SpO2 baixa (87%)",
+    "SpO2 caindo na última hora"
+   ]
+  }
+ ],
+ "motion_artifact": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.058,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.111,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.059,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.072,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.045,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.029,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.027,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.014,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.017,
+   "factors": []
+  },
+  {
+   "t": 85,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 90,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 95,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.013,
+   "factors": []
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.014,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.016,
+   "factors": []
+  },
+  {
+   "t": 110,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 115,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.011,
+   "factors": []
+  },
+  {
+   "t": 120,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  }
+ ],
+ "transient_fever": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.055,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.025,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.026,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.033,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.029,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.028,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.02,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.02,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.038,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.033,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.044,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.085,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.07,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.071,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.077,
+   "factors": []
+  },
+  {
+   "t": 85,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.096,
+   "factors": []
+  },
+  {
+   "t": 90,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.086,
+   "factors": []
+  },
+  {
+   "t": 95,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.111,
+   "factors": []
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.134,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.144,
+   "factors": []
+  },
+  {
+   "t": 110,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.068,
+   "factors": []
+  },
+  {
+   "t": 115,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.063,
+   "factors": []
+  },
+  {
+   "t": 120,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.054,
+   "factors": []
+  },
+  {
+   "t": 125,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.067,
+   "factors": []
+  },
+  {
+   "t": 130,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.089,
+   "factors": []
+  },
+  {
+   "t": 135,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.051,
+   "factors": []
+  },
+  {
+   "t": 140,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.075,
+   "factors": []
+  },
+  {
+   "t": 145,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.065,
+   "factors": []
+  },
+  {
+   "t": 150,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.045,
+   "factors": []
+  },
+  {
+   "t": 155,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.052,
+   "factors": []
+  },
+  {
+   "t": 160,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.043,
+   "factors": []
+  },
+  {
+   "t": 165,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.033,
+   "factors": []
+  },
+  {
+   "t": 170,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.053,
+   "factors": []
+  },
+  {
+   "t": 175,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.054,
+   "factors": []
+  },
+  {
+   "t": 180,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.058,
+   "factors": []
+  },
+  {
+   "t": 185,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.022,
+   "factors": []
+  },
+  {
+   "t": 190,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.019,
+   "factors": []
+  },
+  {
+   "t": 195,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.025,
+   "factors": []
+  },
+  {
+   "t": 200,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.021,
+   "factors": []
+  },
+  {
+   "t": 205,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.024,
+   "factors": []
+  },
+  {
+   "t": 210,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.022,
+   "factors": []
+  },
+  {
+   "t": 215,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.015,
+   "factors": []
+  },
+  {
+   "t": 220,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.021,
+   "factors": []
+  },
+  {
+   "t": 225,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.017,
+   "factors": []
+  },
+  {
+   "t": 230,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.018,
+   "factors": []
+  },
+  {
+   "t": 235,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.018,
+   "factors": []
+  },
+  {
+   "t": 240,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.018,
+   "factors": []
+  }
+ ],
+ "sepsis_recovery": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.055,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.031,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.034,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.037,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.035,
+   "factors": []
+  },
+  {
+   "t": 35,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.099,
+   "factors": []
+  },
+  {
+   "t": 40,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.077,
+   "factors": []
+  },
+  {
+   "t": 45,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.075,
+   "factors": []
+  },
+  {
+   "t": 50,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.093,
+   "factors": []
+  },
+  {
+   "t": 55,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.072,
+   "factors": []
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.058,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.046,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.07,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.07,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.067,
+   "factors": []
+  },
+  {
+   "t": 85,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.066,
+   "factors": []
+  },
+  {
+   "t": 90,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.054,
+   "factors": []
+  },
+  {
+   "t": 95,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.051,
+   "factors": []
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.067,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.068,
+   "factors": []
+  },
+  {
+   "t": 110,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.068,
+   "factors": []
+  },
+  {
+   "t": 115,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.063,
+   "factors": []
+  },
+  {
+   "t": 120,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.066,
+   "factors": []
+  },
+  {
+   "t": 125,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.13,
+   "factors": []
+  },
+  {
+   "t": 130,
+   "level": "baixo",
+   "news2": 2,
+   "risk": 0.129,
+   "factors": []
+  },
+  {
+   "t": 135,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.162,
+   "factors": []
+  },
+  {
+   "t": 140,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.203,
+   "factors": []
+  },
+  {
+   "t": 145,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.602,
+   "factors": []
+  },
+  {
+   "t": 150,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.622,
+   "factors": []
+  },
+  {
+   "t": 155,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.341,
+   "factors": []
+  },
+  {
+   "t": 160,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.349,
+   "factors": []
+  },
+  {
+   "t": 165,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.328,
+   "factors": []
+  },
+  {
+   "t": 170,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.662,
+   "factors": []
+  },
+  {
+   "t": 175,
+   "level": "baixo",
+   "news2": 5,
+   "risk": 0.624,
+   "factors": []
+  },
+  {
+   "t": 180,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.694,
+   "factors": [
+    "FR alterada (21/min)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 185,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.665,
+   "factors": [
+    "FR alterada (21/min)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 190,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.728,
+   "factors": [
+    "FR alterada (23/min)",
+    "FR subindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 195,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.767,
+   "factors": [
+    "FR alterada (23/min)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 200,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.753,
+   "factors": [
+    "FR alterada (22/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 205,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.776,
+   "factors": [
+    "FR alterada (22/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 210,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.779,
+   "factors": [
+    "FR alterada (22/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 215,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.757,
+   "factors": [
+    "FR alterada (22/min)",
+    "FR subindo na última hora",
+    "SpO2 caindo na última hora"
+   ]
+  },
+  {
+   "t": 220,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.779,
+   "factors": [
+    "FR alterada (21/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 225,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.782,
+   "factors": [
+    "FR alterada (22/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 230,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.81,
+   "factors": [
+    "FR alterada (22/min)",
+    "SpO2 caindo na última hora",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 235,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.894,
+   "factors": [
+    "FR alterada (23/min)",
+    "FC alterada (112 bpm)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 240,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.902,
+   "factors": [
+    "FR alterada (23/min)",
+    "FC alterada (114 bpm)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 245,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.889,
+   "factors": [
+    "FR alterada (22/min)",
+    "FC alterada (114 bpm)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 250,
+   "level": "medio",
+   "news2": 6,
+   "risk": 0.886,
+   "factors": [
+    "FR alterada (22/min)",
+    "FC alterada (114 bpm)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 255,
+   "level": "medio",
+   "news2": 7,
+   "risk": 0.829,
+   "factors": [
+    "FR alterada (25/min)",
+    "FC alterada (112 bpm)",
+    "FC subindo na última hora"
+   ]
+  },
+  {
+   "t": 260,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.849,
+   "factors": [
+    "FR alterada (25/min)",
+    "FC alterada (112 bpm)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 265,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.858,
+   "factors": [
+    "FR alterada (26/min)",
+    "FC alterada (113 bpm)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 270,
+   "level": "alto",
+   "news2": 6,
+   "risk": 0.885,
+   "factors": [
+    "FR alterada (24/min)",
+    "FC alterada (113 bpm)",
+    "FR subindo na última hora"
+   ]
+  },
+  {
+   "t": 275,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.915,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (115 bpm)"
+   ]
+  },
+  {
+   "t": 280,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.908,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 285,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.904,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (92%)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 290,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.918,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 295,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.908,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 300,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.921,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 305,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.91,
+   "factors": [
+    "FR alterada (27/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 310,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.904,
+   "factors": [
+    "FR alterada (26/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 315,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.917,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (115 bpm)"
+   ]
+  },
+  {
+   "t": 320,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.913,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 325,
+   "level": "alto",
+   "news2": 8,
+   "risk": 0.913,
+   "factors": [
+    "FR alterada (25/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (115 bpm)"
+   ]
+  },
+  {
+   "t": 330,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.926,
+   "factors": [
+    "FR alterada (25/min)",
+    "FC alterada (116 bpm)"
+   ]
+  },
+  {
+   "t": 335,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.918,
+   "factors": [
+    "FR alterada (25/min)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 340,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.857,
+   "factors": [
+    "FR alterada (25/min)",
+    "FC alterada (117 bpm)"
+   ]
+  },
+  {
+   "t": 345,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.894,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (115 bpm)"
+   ]
+  },
+  {
+   "t": 350,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.903,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (112 bpm)"
+   ]
+  },
+  {
+   "t": 355,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.895,
+   "factors": [
+    "FR alterada (24/min)",
+    "SpO2 baixa (93%)",
+    "FC alterada (112 bpm)"
+   ]
+  },
+  {
+   "t": 360,
+   "level": "alto",
+   "news2": 7,
+   "risk": 0.87,
+   "factors": [
+    "FR alterada (26/min)",
+    "FC alterada (113 bpm)"
+   ]
+  },
+  {
+   "t": 365,
+   "level": "alto",
+   "news2": 6,
+   "risk": 0.897,
+   "factors": [
+    "FR alterada (24/min)",
+    "FC alterada (113 bpm)"
+   ]
+  },
+  {
+   "t": 370,
+   "level": "alto",
+   "news2": 6,
+   "risk": 0.891,
+   "factors": [
+    "FR alterada (24/min)",
+    "FC alterada (113 bpm)"
+   ]
+  },
+  {
+   "t": 375,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.844,
+   "factors": [
+    "FR alterada (23/min)"
+   ]
+  },
+  {
+   "t": 380,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.826,
+   "factors": [
+    "FR alterada (22/min)"
+   ]
+  },
+  {
+   "t": 385,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.863,
+   "factors": [
+    "FR alterada (23/min)"
+   ]
+  },
+  {
+   "t": 390,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.86,
+   "factors": [
+    "FR alterada (24/min)"
+   ]
+  },
+  {
+   "t": 395,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.849,
+   "factors": [
+    "FR alterada (24/min)"
+   ]
+  },
+  {
+   "t": 400,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.856,
+   "factors": [
+    "FR alterada (22/min)"
+   ]
+  },
+  {
+   "t": 405,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.831,
+   "factors": [
+    "FR alterada (22/min)"
+   ]
+  },
+  {
+   "t": 410,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.842,
+   "factors": [
+    "FR alterada (23/min)"
+   ]
+  },
+  {
+   "t": 415,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.889,
+   "factors": [
+    "FR alterada (23/min)"
+   ]
+  },
+  {
+   "t": 420,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.808,
+   "factors": [
+    "FR alterada (23/min)"
+   ]
+  },
+  {
+   "t": 425,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.823,
+   "factors": [
+    "FR alterada (22/min)"
+   ]
+  },
+  {
+   "t": 430,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.883,
+   "factors": [
+    "FR alterada (22/min)"
+   ]
+  },
+  {
+   "t": 435,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.872,
+   "factors": [
+    "FR alterada (21/min)"
+   ]
+  },
+  {
+   "t": 440,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.877,
+   "factors": [
+    "FR alterada (22/min)"
+   ]
+  },
+  {
+   "t": 445,
+   "level": "medio",
+   "news2": 5,
+   "risk": 0.852,
+   "factors": [
+    "FR alterada (21/min)"
+   ]
+  },
+  {
+   "t": 450,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.801,
+   "factors": [
+    "FR alterada (22/min)"
+   ]
+  },
+  {
+   "t": 455,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.861,
+   "factors": [
+    "FR alterada (21/min)"
+   ]
+  },
+  {
+   "t": 460,
+   "level": "medio",
+   "news2": 3,
+   "risk": 0.789,
+   "factors": [
+    "FR alterada (22/min)"
+   ]
+  },
+  {
+   "t": 465,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.759,
+   "factors": [
+    "FR alterada (21/min)"
+   ]
+  },
+  {
+   "t": 470,
+   "level": "medio",
+   "news2": 3,
+   "risk": 0.688,
+   "factors": [
+    "FR alterada (21/min)"
+   ]
+  },
+  {
+   "t": 475,
+   "level": "medio",
+   "news2": 1,
+   "risk": 0.678,
+   "factors": [
+    "padrão de risco identificado pelo modelo nas últimas 2 h"
+   ]
+  },
+  {
+   "t": 480,
+   "level": "medio",
+   "news2": 3,
+   "risk": 0.68,
+   "factors": [
+    "FR alterada (21/min)"
+   ]
+  },
+  {
+   "t": 485,
+   "level": "medio",
+   "news2": 2,
+   "risk": 0.67,
+   "factors": [
+    "padrão de risco identificado pelo modelo nas últimas 2 h"
+   ]
+  },
+  {
+   "t": 490,
+   "level": "medio",
+   "news2": 2,
+   "risk": 0.679,
+   "factors": [
+    "padrão de risco identificado pelo modelo nas últimas 2 h"
+   ]
+  },
+  {
+   "t": 495,
+   "level": "medio",
+   "news2": 1,
+   "risk": 0.615,
+   "factors": [
+    "padrão de risco identificado pelo modelo nas últimas 2 h"
+   ]
+  },
+  {
+   "t": 500,
+   "level": "medio",
+   "news2": 3,
+   "risk": 0.621,
+   "factors": [
+    "FR alterada (21/min)"
+   ]
+  },
+  {
+   "t": 505,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.666,
+   "factors": [
+    "FR alterada (21/min)"
+   ]
+  },
+  {
+   "t": 510,
+   "level": "medio",
+   "news2": 4,
+   "risk": 0.636,
+   "factors": [
+    "FR alterada (21/min)"
+   ]
+  },
+  {
+   "t": 515,
+   "level": "medio",
+   "news2": 1,
+   "risk": 0.522,
+   "factors": [
+    "padrão de risco identificado pelo modelo nas últimas 2 h"
+   ]
+  },
+  {
+   "t": 520,
+   "level": "medio",
+   "news2": 1,
+   "risk": 0.384,
+   "factors": []
+  },
+  {
+   "t": 525,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.303,
+   "factors": []
+  },
+  {
+   "t": 530,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.23,
+   "factors": []
+  },
+  {
+   "t": 535,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.358,
+   "factors": []
+  },
+  {
+   "t": 540,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.232,
+   "factors": []
+  },
+  {
+   "t": 545,
+   "level": "baixo",
+   "news2": 3,
+   "risk": 0.246,
+   "factors": []
+  },
+  {
+   "t": 550,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.145,
+   "factors": []
+  },
+  {
+   "t": 555,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.149,
+   "factors": []
+  },
+  {
+   "t": 560,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.14,
+   "factors": []
+  },
+  {
+   "t": 565,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.133,
+   "factors": []
+  },
+  {
+   "t": 570,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.156,
+   "factors": []
+  },
+  {
+   "t": 575,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.225,
+   "factors": []
+  },
+  {
+   "t": 580,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.187,
+   "factors": []
+  },
+  {
+   "t": 585,
+   "level": "baixo",
+   "news2": 1,
+   "risk": 0.236,
+   "factors": []
+  },
+  {
+   "t": 590,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.222,
+   "factors": []
+  },
+  {
+   "t": 595,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.221,
+   "factors": []
+  },
+  {
+   "t": 600,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.093,
+   "factors": []
+  }
+ ],
+ "signal_loss": [
+  {
+   "t": 0,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 5,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "aguardando 15 min de dados"
+   ]
+  },
+  {
+   "t": 10,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.058,
+   "factors": []
+  },
+  {
+   "t": 15,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.111,
+   "factors": []
+  },
+  {
+   "t": 20,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.081,
+   "factors": []
+  },
+  {
+   "t": 25,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.076,
+   "factors": []
+  },
+  {
+   "t": 30,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: SpO2"
+   ]
+  },
+  {
+   "t": 35,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: SpO2"
+   ]
+  },
+  {
+   "t": 40,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: SpO2"
+   ]
+  },
+  {
+   "t": 45,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: SpO2"
+   ]
+  },
+  {
+   "t": 50,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: SpO2"
+   ]
+  },
+  {
+   "t": 55,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: SpO2"
+   ]
+  },
+  {
+   "t": 60,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.018,
+   "factors": []
+  },
+  {
+   "t": 65,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  },
+  {
+   "t": 70,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.008,
+   "factors": []
+  },
+  {
+   "t": 75,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.01,
+   "factors": []
+  },
+  {
+   "t": 80,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: FC, FR, SpO2, temperatura"
+   ]
+  },
+  {
+   "t": 85,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: FC, FR, SpO2, temperatura"
+   ]
+  },
+  {
+   "t": 90,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: FC, FR, SpO2, temperatura"
+   ]
+  },
+  {
+   "t": 95,
+   "level": "sem_sinal",
+   "news2": null,
+   "risk": null,
+   "factors": [
+    "sensor sem leitura: FC, FR, SpO2, temperatura"
+   ]
+  },
+  {
+   "t": 100,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.008,
+   "factors": []
+  },
+  {
+   "t": 105,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.012,
+   "factors": []
+  },
+  {
+   "t": 110,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  },
+  {
+   "t": 115,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  },
+  {
+   "t": 120,
+   "level": "baixo",
+   "news2": 0,
+   "risk": 0.009,
+   "factors": []
+  }
+ ]
+}

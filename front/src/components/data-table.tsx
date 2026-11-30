@@ -370,7 +370,7 @@ export function DataTable<TData extends RowData>({
                   colSpan={columns.length}
                   className="h-24 text-center"
                 >
-                  Nenhum resultado encontrado.
+                  No results found.
                 </TableCell>
               </TableRow>
             )}
@@ -393,7 +393,7 @@ export function DataTable<TData extends RowData>({
             disabled={!table.getCanPreviousPage()}
           >
             <ChevronLeft className="size-4" aria-hidden="true" />
-            Anterior
+            Previous
           </Button>
 
           <Button
@@ -402,7 +402,7 @@ export function DataTable<TData extends RowData>({
             onClick={() => table.nextPage()}
             disabled={!table.getCanNextPage()}
           >
-            Próximo
+            Next
             <ChevronRight className="size-4" aria-hidden="true" />
           </Button>
       </div>

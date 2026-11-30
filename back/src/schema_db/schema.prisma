@@ -6,3 +6,41 @@ generator client {
 datasource db {
   provider = "postgresql"
 }
+
+model Patient {
+  id           String        @id @default(uuid())
+  code         String        @unique // Ex: "anon-001" (LGPD)
+  bed          String        // Ex: "Enfermaria B - Leito 04"
+  activeAlert  String        @default("low") // "low" | "medium" | "high" | "no_signal"
+  observations Observation[]
+  alerts       Alert[]
+}
+
+model Observation {
+  id              String   @id @default(uuid())
+  patientId       String
+  patient         Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  
+  simulatedTime   DateTime // Horário simulado (avançando de 5 em 5 min)
+  heartRate       Float?   // Nullable! Nunca 0 se faltar sinal
+  spo2            Float?
+  respiratoryRate Float?
+  temperature     Float?
+  
+  news2Score      Int?
+  aiRiskScore     Float?
+  riskLevel       String   @default("low") // Retorno da IA
+  fhirPayload     Json     // Guarda o JSON FHIR R4 para demonstrar interoperabilidade
+
+  @@index([patientId, simulatedTime])
+}
+
+model Alert {
+  id             String    @id @default(uuid())
+  patientId      String
+  patient        Patient   @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  level          String    // "medium" | "high"
+  message        String
+  acknowledged   Boolean   @default(false)
+  createdAt      DateTime  @default(now())
+}
