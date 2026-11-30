@@ -1,6 +1,6 @@
-import express, { Request } from "express";
+import express from "express";
 import router from "@/router";
-import cors, { CorsOptions, CorsOptionsDelegate, CorsRequest } from "cors";
+import cors, { CorsOptions } from "cors";
 import cookieParser from "cookie-parser";
 import helmet from "helmet";
 import requestIdMiddleware from "@/middlewares/requestId";
@@ -19,24 +19,20 @@ app.use(helmet({ crossOriginResourcePolicy: { policy: "cross-origin" } }));
 // Identificador da requisição (req.requestId + header X-Request-Id)
 app.use(requestIdMiddleware);
 
-// 1. configurar o cors
-const dynamicOrigins: CorsOptionsDelegate<Request> = (req, callback) => {
-  let corsOptions: CorsOptions = {
-    origin: [
-      "http://localhost:5174",
-      "http://localhost:5173",
-      "http://10.1.1.201:5174",
-      "http://10.1.1.180:5177",
-      "https://chronotracker.sinosbyte.com.br",
-      "https://chrono-hml.sinosbyte.com.br"
-    ],
-    credentials: true,
-    allowedHeaders: ["Content-Type", "Authorization", "x-workspace-id"],
-  };
+// 1. CORS: só origens de rede local, a menos que CORS_ORIGINS (lista separada por vírgula) defina outras
+const LOCAL_NETWORK_ORIGIN =
+  /^https?:\/\/(localhost|127\.0\.0\.1|\[::1\]|10(\.\d{1,3}){3}|192\.168(\.\d{1,3}){2}|172\.(1[6-9]|2\d|3[01])(\.\d{1,3}){2})(:\d+)?$/;
+const configuredOrigins = (process.env.CORS_ORIGINS ?? "")
+  .split(",")
+  .map((o) => o.trim())
+  .filter(Boolean);
 
-  callback(null, corsOptions);
+const corsOptions: CorsOptions = {
+  origin: configuredOrigins.length > 0 ? configuredOrigins : [LOCAL_NETWORK_ORIGIN],
+  credentials: true,
+  allowedHeaders: ["Content-Type", "Authorization", "x-workspace-id"],
 };
-app.use(cors(dynamicOrigins));
+app.use(cors(corsOptions));
 
 // 2. parse dos cookies + ajuste para as apis expostas com rateLimiting
 app.use(cookieParser());

@@ -1,5 +1,6 @@
 // src/prisma/index.ts
 import { PrismaNeon } from "@prisma/adapter-neon";
+import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "@prisma/client";
 import { env } from "node:process";
 
@@ -17,12 +18,17 @@ if (!Number.isFinite(connectionTimeoutMs) || !Number.isInteger(connectionTimeout
   throw new Error("CONNECTION_TIMEOUT_MS deve ser um inteiro positivo finito. Padrão quando não definido: 5000.");
 }
 
-const adapter = new PrismaNeon({
+const poolOptions = {
   connectionString: env.DATABASE_URL,
   max: dbPoolMax,
   idleTimeoutMillis: idleTimeoutMs,
   connectionTimeoutMillis: connectionTimeoutMs,
-});
+};
+
+// The Neon adapter talks over websockets and cannot reach a plain local Postgres.
+const adapter = env.DATABASE_URL?.includes("neon.tech")
+  ? new PrismaNeon(poolOptions)
+  : new PrismaPg(poolOptions);
 
 // errorFormat "minimal": mensagens de erro do Prisma sem o trecho da consulta (que pode ter dados pessoais)
 const prisma = new PrismaClient({

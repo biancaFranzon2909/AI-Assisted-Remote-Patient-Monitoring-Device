@@ -34,6 +34,12 @@ uvicorn app:app --port 8000
 ```
 Open **http://localhost:8000/docs** to try it in the browser (click `POST /predict` → *Try it out* → *Execute*).
 
+**Internal network only.** The service answers only clients from `ALLOWED_NETWORKS` (default: loopback
+and private ranges; anything else gets 403), CORS accepts only localhost/private-network origins
+unless `CORS_ALLOW_ORIGIN_REGEX` says otherwise, and Docker publishes the port on `AI_PUBLISH_ADDR`
+(default `127.0.0.1`). Copy `ai_service/.env.example` to `ai_service/.env` to change them; without
+Docker, export the same variables before `uvicorn`.
+
 ## How the app calls it
 
 `POST http://localhost:8000/predict` every time a new reading arrives for a patient, sending the
@@ -49,27 +55,28 @@ Open **http://localhost:8000/docs** to try it in the browser (click `POST /predi
 
 Response:
 ```json
-{"patient_id": "anon-001", "level": "alto", "risk": 0.87, "news2": 8,
- "factors": ["FR alterada (27/min)", "SpO2 baixa (90%)", "FC alterada (113 bpm)"],
- "drivers": {"modelo": "medio", "news2": "alto", "tendencia_fc": false},
+{"patient_id": "anon-001", "level": "high", "risk_score": 0.87, "news2": 8,
+ "reasons": ["Abnormal RR (27/min)", "Low SpO2 (90%)", "Abnormal HR (113 bpm)"],
+ "drivers": {"model": "medium", "news2": "high", "hr_trend": false},
  "discarded_readings": 0, "missing": []}
 ```
 
 | field | meaning |
 |---|---|
-| `level` | `baixo` / `medio` / `alto` (clinical alert) or `sem_sinal` (sensor problem, **not** a clinical alert) |
-| `risk` | model risk score 0–1 for deterioration in the next 4 h (a ranking score, not a calibrated probability) |
+| `level` | `low` / `medium` / `high` (clinical alert) or `no_signal` (fewer than 3 vitals reporting, or under 15 min of data: **not** a clinical alert) |
+| `risk_score` | model risk score 0–1 for deterioration in the next 4 h (a ranking score, not a calibrated probability) |
 | `news2` | partial NEWS2 (4 vitals only) at the latest reading |
-| `factors` | up to 3 human-readable reasons for the alert (empty when `baixo`) |
+| `reasons` | up to 3 human-readable reasons for the alert (empty when `low`) |
 | `drivers` | which component is raising the level: model, NEWS2 band, HR trend |
 | `discarded_readings` | readings rejected by the signal-quality filter in the window |
-| `missing` | vitals with no reading at the latest time point |
+| `missing` | vitals with no reading at the latest time point; with 1 missing the tier is still computed from the other 3 and `reasons` ends with "Not reporting: …" |
 
 Rules for the caller:
 - **`time` is simulated time**, 5 minutes apart, even if the simulator sends a reading every second.
 - **A missing value is `null`, never `0`.**
 - Send the whole 2 h window on every call; the service keeps no state.
-- `POST /predict/fhir` accepts the same thing as a list of FHIR R4 `Observation` resources (LOINC
+- `POST /predict/fhir` accepts the same thing as FHIR R4 resources: one `Observation` per vital, a
+  vital-signs panel `Observation` with the vitals as components, or a `Bundle` of them (LOINC
   8867-4, 9279-1, 59408-5, 8310-5), so the app can forward exactly what it stores.
 
 ## How the level is decided
@@ -78,7 +85,7 @@ Rules for the caller:
    median-of-3 filter, so a single-sample spike (motion artefact) never reaches the score.
 2. Three detectors run on every 5-minute point of the window:
    - **ML model** (LightGBM, 55 features over 1 h and 2 h windows: mean, min, max, SD, slope,
-     missingness, plus partial NEWS2 sub-scores) → `medio` above the validation threshold, `alto` above
+     missingness, plus partial NEWS2 sub-scores) → `medium` above the validation threshold, `high` above
      the high-precision threshold;
    - **partial NEWS2 band:** 0–4 low, 5–6 or any single red parameter medium, ≥7 high;
    - **HR trend:** HR up ≥25 bpm across the 2 h window → at least medium (catches haemorrhage, where
@@ -115,14 +122,14 @@ Reproduce: `python training/train.py --data <folder with the three .csv.gz files
 `python tests/run_scenarios.py --seeds 10` replays each clinical scenario 10 times with different noise,
 calling the engine once per new reading exactly as the app does. Result: **113/120 runs as expected**
 (details in `training/results/scenario_results.md`). The only miss is opioid respiratory depression,
-which reaches `medio` on time but the score hits 7 only in the last minutes of the 3 h scenario, so the
-15-min persistence rule fires `alto` after the scenario ends; with the plateau extended to 210 min it
-reaches `alto` in 10/10 runs.
+which reaches `medium` on time but the score hits 7 only in the last minutes of the 3 h scenario, so the
+15-min persistence rule fires `high` after the scenario ends; with the plateau extended to 210 min it
+reaches `high` in 10/10 runs.
 
 ## Privacy
 
 The service receives only a pseudonymous `patient_id` and vital signs: no name, document number or date
-of birth. It stores nothing. The training data (eICU-CRD Demo) is de-identified and openly licensed
+of birth. It stores nothing and is reachable only from the internal network (see *Run the service*). The training data (eICU-CRD Demo) is de-identified and openly licensed
 (ODbL).
 
 ## Data citation

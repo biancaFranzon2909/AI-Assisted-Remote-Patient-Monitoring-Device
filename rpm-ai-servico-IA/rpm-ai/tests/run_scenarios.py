@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT / "ai_service"))
 from rpm.engine import Engine  # noqa: E402
 
 KEY = {"heart_rate": "hr", "respiratory_rate": "rr", "spo2": "spo2", "temperature": "temp"}
-RANK = {"sem_sinal": -1, "baixo": 0, "medio": 1, "alto": 2}
+RANK = {"no_signal": -1, "low": 0, "medium": 1, "high": 2}
 T0 = datetime(2026, 11, 30, 8, 0, tzinfo=timezone.utc)
 
 
@@ -68,7 +68,7 @@ def run(engine, rows):
     for i, (t, _) in enumerate(rows):
         window = [r for tt, r in rows[: i + 1] if tt > t - 120]
         res = engine.assess("sim", window)
-        out.append((t, res["level"], res["news2"], res["risk"], res["factors"]))
+        out.append((t, res["level"], res["news2"], res["risk_score"], res["reasons"]))
     return out
 
 
@@ -81,15 +81,16 @@ def first(levels, at_least):
 
 def check(sid, lv):
     """Pass criteria derived from each scenario's 'expected' text (±30 min tolerance; earlier warning allowed)."""
-    fm, fh = first(lv, "medio"), first(lv, "alto")
+    fm, fh = first(lv, "medium"), first(lv, "high")
     mx = max(RANK[x[1]] for x in lv)
     in_range = lambda x, lo, hi: x is not None and lo <= x <= hi
     if sid in ("stable", "motion_artifact", "transient_fever"):
         return mx == 0, "nunca alertou" if mx == 0 else f"alertou em t={fm}"
     if sid == "signal_loss":
-        nosig = [t for t, l, *_ in lv if l == "sem_sinal"]
-        ok = mx <= 0 and any(30 <= t < 60 for t in nosig) and any(80 <= t < 100 for t in nosig)
-        return ok, f"'sem sinal' em {len(nosig)} leituras, sem alerta clínico" if ok else f"max={mx}"
+        # SpO2-only dropout (30-60) keeps the clinical tier; full dropout (80-100) is "no_signal"
+        nosig = [t for t, l, *_ in lv if l == "no_signal"]
+        ok = mx <= 0 and not any(35 <= t <= 60 for t in nosig) and any(80 <= t <= 100 for t in nosig)
+        return ok, f"'sem sinal' em {len(nosig)} leituras, sem alerta clínico" if ok else f"max={mx}, no_signal em {nosig}"
     exp = {"sepsis": (240, 360), "sepsis_hypothermic": (None, None), "respiratory_failure": (120, 240),
            "heart_failure": (None, 120), "opioid_respiratory_depression": (120, 180),
            "sepsis_recovery": (None, 300)}
@@ -103,7 +104,7 @@ def check(sid, lv):
         if sid == "sepsis_hypothermic":
             ok = fm is not None
         if sid == "sepsis_recovery":
-            ok &= lv[-1][1] == "baixo"
+            ok &= lv[-1][1] == "low"
         return ok, f"médio em t={fm}, alto em t={fh}" + (f", final={lv[-1][1]}" if sid == "sepsis_recovery" else "")
     if sid == "hemorrhage":
         return fm is not None, f"primeiro alerta em t={fm}, NEWS2 máx={max(x[2] or 0 for x in lv)}"
